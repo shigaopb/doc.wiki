@@ -47,3 +47,34 @@ ln -s /usr/local/gcc7.3.0/bin/c++ /bin/c++
 
 验证：gcc -v
 
+
+
+编译报错解决方案：
+GNU7.3.0安装-sanitizer_platform_limits_posix.cc:157:10: fatal error: sys/ustat.h: No such file or directory
+【解决问题】
+GNU7.3.0安装-sanitizer_platform_limits_posix.cc:157:10: fatal error: sys/ustat.h: No such file or directory
+【诱发原因】
+/usr/include/linux目录下没有ustat.h头文件
+【深层诱因】
+The obsolete function ustat is no longer available to newly linked binaries; the headers <ustat.h> and <sys/ustat.h> have been removed. This function has been deprecated in favor of fstatfs and statfs.
+
+“The release notes for glibc 2.28”
+
+【解决方案】
+修改GNU目录下libsanitizer/sanitizer_common/sanitizer_platform_limits_posix.cc文件
+
+// 注释该行代码（157行）
+#include <sys/ustat.h> 
+ 
+// 注释该行代码（250行）
+unsigned struct_ustat_sz = sizeof(struct ustat);
+ 
+// 添加该下列代码（250行后追加）
+#if defined(__aarch64__) || defined(__s390x__) || defined (__mips64) || defined(__powerpc64__) || defined(__arch64__) || defined(__sparcv9) || defined(__x86_64__)
+#define SIZEOF_STRUCT_USTAT 32
+#elif defined(__arm__) || defined(__i386__) || defined(__mips__) || defined(__powerpc__) || defined(__s390__)
+#define SIZEOF_STRUCT_USTAT 20
+#else
+#error Unknown size of struct ustat
+#endif
+  unsigned struct_ustat_sz = SIZEOF_STRUCT_USTAT;
