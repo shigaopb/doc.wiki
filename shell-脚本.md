@@ -1,7 +1,5 @@
 
 #!/bin/bash
-# Copyright © Huawei Technologies Co., Ltd. 2010-2019. All rights reserved.
-
 #编译
 compile_cmake() {
     sh ${TOP_ECS_DIR}/build/common/compile_cmake.sh
