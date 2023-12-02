@@ -1,4 +1,5 @@
 gdb attach 线程ID
+退出gdb调试：detach
 i thread   查看有哪些线程
 thread apply all bt   查看所有线程堆栈
 gdb地址断点： b *0xfffffff
