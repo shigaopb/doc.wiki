@@ -1,4 +1,6 @@
 1、移动语义（move，forward）
+   # 左值：有标识符，可取地址；# 纯右值：没有标识符，不能取地址，不能放在赋值运算符左边（lamba表达式是纯右值）
+    std::move()强制转换为右值的引用。
 2、lambda表达式
 3、初始化列表（std::initializer_list<std::string>ls）
 4、类型推导（auto，decltype）
