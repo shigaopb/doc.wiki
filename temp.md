@@ -1,0 +1,1 @@
+fx6879b 芯片支持的频段包括:1. L-Band:35-38 GHz2. S-Band:24-26 GHz3. C-Band:2-5 GHz4. X-Band:10-12 GHz5. Ku-Band:18-27 GHz6. K-Band:40-42 GHz7. V-Band:48-50 GHz8. L-Band-S:35-38 GHz,48-50 GHz9. S-Band-S:24-26 GHz,40-42 GHz10. C-Band-S:2-5 GHz,18-27 GHz11. X-Band-S:10-12 GHz,24-26 GHz12. Ku-Band-S:18-27 GHz,40-42 GHz13. K-Band-S:40-42 GHz,48-50 GHz14. V-Band-S:48-50 GHz
