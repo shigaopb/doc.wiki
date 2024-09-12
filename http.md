@@ -35,6 +35,7 @@ https://blog.csdn.net/weixin_34187862/article/details/94688612
 https://www.jianshu.com/p/0c519fc6248b
 https://wiki.huawei.com/domains/1493/wiki/6383/WIKI20230410979482
 https://blog.csdn.net/pwl999/article/details/109397700
+https://www.kernel.org/doc/html
 
 电子书
 https://www.dedao.cn/ebook/detail?id=N5lDqb9b47pXZxGn1kBzPlMyQArYv0q8qEwqe85E2aVKdo9jNgOLRmDJ6nXLm16K&source=douban
