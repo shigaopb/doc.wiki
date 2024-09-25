@@ -51,6 +51,9 @@ https://www.xuebuyuan.com/3206943.html
 https://id1.cloud.huawei.com/CAS/portal/loginAuth.html?reqClientType=26&loginChannel=26000000&regionCode=cn&loginUrl=https%3A%2F%2Fid1.cloud.huawei.com%3A443%2FCAS%2Fportal%2FloginAuth.html&lang=zh-cn&themeName=red&clientID=10049053&scope=https%3A%2F%2Fwww.huawei.com%2Fauth%2Faccount%2Fnopwdlowlogin&state=null&service=https%3A%2F%2Foauth-login1.cloud.huawei.com%2Foauth2%2Fv3%2FloginCallback%3Faccess_type%3Doffline%26client_id%3D10049053%26code_challenge_method%3DS256%26display%3Dpage%26flowID%3D0a8a644b000001d17261131409872285%26h%3D1726113140.9890%26include_granted_scopes%3Dtrue%26lang%3Dzh-cn%26nonce%3Ddefault%26prompt%3Dlogin%26redirect_uri%3Dhttps%253A%252F%252Fwww.vmall.com%252Faccount%252Fatlogin%253Furl%253D%25252Fmember%25252Fenterprise%25253F_t%25253D1660547281459%26response_type%3Dcode%26scope%3Dopenid%2Bhttps%253A%252F%252Fwww.huawei.com%252Fauth%252Faccount%252Fbase.profile%2Bhttps%253A%252F%252Fwww.huawei.com%252Fauth%252Faccount%252Faccountlist%2Bhttps%253A%252F%252Fwww.huawei.com%252Fauth%252Faccount%252Fnopwdlowlogin%26v%3D4099875ef6d7d73e743eefe5faca338a1928bbb5071771e7f46bc274e6c76e56&validated=true
 
 
+装机配置：https://idp.huawei.com/idp-designer-war/design?op=edit
+
+
 
 
 
