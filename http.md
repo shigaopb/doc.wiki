@@ -54,7 +54,7 @@ https://id1.cloud.huawei.com/CAS/portal/loginAuth.html?reqClientType=26&loginCha
 装机配置：https://idp.huawei.com/idp-designer-war/design?op=edit
 
 
-30016629  l00D16629   110.41.152.112   46629   l00D16629
+30016629  l00D16629   jumperIP: 110.41.152.112   jumper端口：46629   l00D16629
 
 
 
